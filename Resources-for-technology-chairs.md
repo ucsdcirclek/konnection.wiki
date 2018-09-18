@@ -1,4 +1,4 @@
-**Tutorials **
+**Tutorials**
 
 **Codecademy's web development path courses**
 https://www.codecademy.com/learn/paths/web-development
