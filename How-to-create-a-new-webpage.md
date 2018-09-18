@@ -1,0 +1,1 @@
+Routes, page creation, opening the page
