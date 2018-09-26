@@ -71,8 +71,10 @@ Make a new folder called "Code" *in your computer*
 `composer install`
 
 *Step 8*
-`git mv .env.example .env`
+`mv .env.example .env`
 (this renames the file ".env.example" to ".env")
+`git checkout -- .env.example`
+(this ensures that .env.example doesn't get deleted remotely when you push things)
 
 *Step 9*
 `cd config`
@@ -122,6 +124,12 @@ Open a browser and type homestead.test
 (compiles scss and js assets)
 
 *Step 13*
+`git checkout -- config/jwt.php`
+(Prevents changes to jwt.php from being committed)
+`git update-index --assume-unchanged config/app.php`
+(Ensures that this file stays the way it is locally)
+
+*Step 14*
 Open homestead.test in a browser
 
 If the circle k website shows up, congrats! You have completed setup.
