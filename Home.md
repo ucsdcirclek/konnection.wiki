@@ -1,2 +1,2 @@
-Welcome to the konnection wiki!
-# Basic Page Template
+# Welcome to the konnection wiki!
+### Here you will find information on setting up and several website features
